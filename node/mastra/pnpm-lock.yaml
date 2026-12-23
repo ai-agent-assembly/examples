@@ -1726,8 +1726,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.21.3:
-    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -2001,7 +2001,7 @@ snapshots:
       picomatch: 4.0.7
       posthog-node: 5.52.1
       re2js: 2.8.6
-      ws: 8.21.3
+      ws: 8.23.4
       xxhash-wasm: 1.1.0
       zod: 4.6.5
     transitivePeerDependencies:
@@ -3453,7 +3453,7 @@ snapshots:
   wrappy@1.0.2:
     optional: true
 
-  ws@8.21.3: {}
+  ws@8.23.4: {}
 
   xxhash-wasm@1.1.0: {}
 
